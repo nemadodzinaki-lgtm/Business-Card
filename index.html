@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipsel Properties - Business Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin: 0 auto 20px;
+            object-fit: cover;
+        }
+        h1 {
+            margin: 0 0 10px 0;
+            font-size: 24px;
+        }
+        .title {
+            color: #f0f0f0;
+            margin-bottom: 20px;
+        }
+        .contact-info {
+            text-align: left;
+            margin: 25px 0;
+        }
+        .contact-item {
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+        }
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            margin-left: 10px;
+        }
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 25px;
+            margin: 5px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        /* QR Code Section Styles */
+        .qr-section {
+            margin: 25px 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+        }
+        .qr-title {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #f0f0f0;
+            font-weight: bold;
+        }
+        .qr-code {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .qr-code img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .qr-instruction {
+            font-size: 12px;
+            margin-top: 10px;
+            color: #e0e0e0;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="z3.jpeg" alt="Dipsel Properties" class="profile-img">
+        <h1>Dipsel Properties</h1>
+        <div class="title">Estate Properties</div>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                📞 <a href="tel:0781142274">078 114 2274 / 084 208 0753</a>
+            </div>
+            <div class="contact-item">
+                ✉️ <a href="mailto:letsebela@gmail.com">letsebela@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                🌐 <a href="https://dipselbuisnesscard.netlify.app/">https://dipselbuisnesscard.netlify.app/</a>
+            </div>
+            <div class="contact-item">
+                📍 <span>Dipsel Properties, Johannesburg</span>
+            </div>
+        </div>
+
+        <!-- QR Code Section -->
+        
+            <div class="qr-title">Scan to View My Portfolio</div>
+            <div class="qr-code">
+                <img src="z5.jpg" alt="QR Code for Dipsel Properties">
+            </div>
+            <div class="qr-instruction">Point your camera at the QR code</div>
+        
+
+        <div class="actions">
+            <a href="tel:0781142274" class="btn">Call Now</a>
+            <a href="mailto:letsebela@gmail.com" class="btn">Send Email</a>
+            <a href="https://dipselbuisnesscard.netlify.app/" class="btn">Visit Website</a>
+        </div>
+    </div>
+</body>
+</html>
